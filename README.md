@@ -9,9 +9,6 @@
   <a href="https://gitlab.com/LS-Studios" target="_blank">
     <img src="https://img.shields.io/static/v1?message=GitLab&logo=gitlab&label=&color=FC6D26&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="GitLab" />
   </a>
-  <a href="https://www.instagram.com/keep_yourmind" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Instagram" />
-  </a>
 </div>
 
 <h1 align="center">Hey there 👋</h1>
